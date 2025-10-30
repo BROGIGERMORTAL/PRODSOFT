@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ProdSoft — Software que impulsa tu equipo</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="page">
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header__inner container">
+      <div class="header__brand">
+        <img src="img/logo.svg" alt="ProdSoft" class="header__logo">
+        <span class="header__title">PRODSOFT</span>
+      </div>
+
+      <nav class="header__nav" role="navigation" aria-label="Menú principal">
+        <a class="header__nav-item header__nav-item--active" href="#home">Inicio</a>
+        <a class="header__nav-item" href="#features">Características</a>
+        <a class="header__nav-item" href="#testimonials">Testimonios</a>
+        <a class="header__nav-item" href="#pricing">Precios</a>
+        <a class="header__nav-item" href="#contact">Contacto</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="button button--ghost header__cta">Iniciar sesión</button>
+        <button class="button button--primary header__cta">Empieza ahora</button>
+        <button class="header__burger" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero__bg"></div>
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <h1 class="hero__title">Software para equipos que quieren avanzar rápido</h1>
+        <p class="hero__subtitle">Gestión, colaboración y métricas en una sola plataforma — diseñado para escalar con tu empresa.</p>
+        <div class="hero__actions">
+          <a href="#pricing" class="button button--primary hero__btn">Probar gratis</a>
+          <a href="#features" class="button button--ghost hero__btn">Ver características</a>
+        </div>
+      </div>
+      <div class="hero__media">
+        <img src="img/hero-illustration.svg" alt="Ilustración del software" class="hero__image">
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="features section">
+    <div class="container">
+      <h2 class="features__title">Lo que ProdSoft ofrece</h2>
+      <p class="features__lead">Soluciones pensadas para mejorar la productividad y la visibilidad de tus proyectos.</p>
+
+      <div class="features__list">
+        <article class="feature feature--highlighted">
+          <div class="feature__icon">⚡</div>
+          <h3 class="feature__title">Automatización inteligente</h3>
+          <p class="feature__desc">Automatiza tareas repetitivas y acelera procesos con flujos personalizables.</p>
+        </article>
+
+        <article class="feature">
+          <div class="feature__icon">🔒</div>
+          <h3 class="feature__title">Seguridad empresarial</h3>
+          <p class="feature__desc">Control de acceso, auditoría y cifrado para mantener tus datos seguros.</p>
+        </article>
+
+        <article class="feature">
+          <div class="feature__icon">📊</div>
+          <h3 class="feature__title">Analíticas en tiempo real</h3>
+          <p class="feature__desc">Mide el rendimiento con dashboards personalizables y alertas.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="testimonials section alt">
+    <div class="container">
+      <h2 class="testimonials__title">Lo que dicen nuestros clientes</h2>
+      <div class="testimonials__grid" id="testimonialsGrid">
+        <blockquote class="testimonial">
+          <img class="testimonial__avatar" src="img/avatar1.svg" alt="Avatar - Laura">
+          <div class="testimonial__body">
+            <p class="testimonial__text">"ProdSoft transformó nuestra forma de trabajar — la visibilidad en los proyectos es otra."</p>
+            <footer class="testimonial__meta">Laura Gómez — Gerente de Operaciones</footer>
+          </div>
+        </blockquote>
+
+        <blockquote class="testimonial testimonial--alt">
+          <img class="testimonial__avatar" src="img/avatar2.svg" alt="Avatar - Miguel">
+          <div class="testimonial__body">
+            <p class="testimonial__text">"El onboarding fue rápido y el soporte nos ayudó con la integración."</p>
+            <footer class="testimonial__meta">Miguel Torres — CTO</footer>
+          </div>
+        </blockquote>
+
+        <blockquote class="testimonial">
+          <img class="testimonial__avatar" src="img/avatar3.svg" alt="Avatar - Ana">
+          <div class="testimonial__body">
+            <p class="testimonial__text">"Las analíticas nos dieron la información necesaria para tomar mejores decisiones."</p>
+            <footer class="testimonial__meta">Ana Ruiz — Analista de Datos</footer>
+          </div>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing" class="pricing section">
+    <div class="container">
+      <h2 class="pricing__title">Planes de precios</h2>
+      <p class="pricing__lead">Planes pensados según el tamaño de tu equipo. Sin sorpresas.</p>
+
+      <div class="pricing__list">
+        <div class="pricing__plan">
+          <h3 class="pricing__name">Básico</h3>
+          <p class="pricing__price">$9 / mes</p>
+          <ul class="pricing__features">
+            <li>Usuarios ilimitados</li>
+            <li>Soporte básico</li>
+            <li>Integraciones esenciales</li>
+          </ul>
+          <button class="button button--ghost">Elegir</button>
+        </div>
+
+        <div class="pricing__plan pricing__plan--recommended">
+          <h3 class="pricing__name">Pro</h3>
+          <p class="pricing__price">$29 / mes</p>
+          <ul class="pricing__features">
+            <li>Automatizaciones avanzadas</li>
+            <li>Soporte prioritario</li>
+            <li>Dashboards personalizados</li>
+          </ul>
+          <button class="button button--primary">Recomendado</button>
+        </div>
+
+        <div class="pricing__plan">
+          <h3 class="pricing__name">Enterprise</h3>
+          <p class="pricing__price">Contáctanos</p>
+          <ul class="pricing__features">
+            <li>Implementación dedicada</li>
+            <li>SLAs a medida</li>
+            <li>Soporte 24/7</li>
+          </ul>
+          <button class="button button--ghost">Contactar</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact section alt">
+    <div class="container">
+      <h2 class="contact__title">Contacto</h2>
+      <p class="contact__lead">¿Tienes dudas? Escríbenos y te responderemos pronto.</p>
+
+      <form id="contactForm" class="form contact__form" novalidate>
+        <div class="form__row">
+          <label class="form__label">
+            <span class="form__label-text">Nombre</span>
+            <input class="form__input" type="text" name="name" required placeholder="Tu nombre">
+            <span class="form__error" aria-hidden="true"></span>
+          </label>
+
+          <label class="form__label">
+            <span class="form__label-text">Correo</span>
+            <input class="form__input" type="email" name="email" required placeholder="tu@correo.com">
+            <span class="form__error" aria-hidden="true"></span>
+          </label>
+        </div>
+
+        <label class="form__label">
+          <span class="form__label-text">Mensaje</span>
+          <textarea class="form__input form__input--textarea" name="message" rows="5" placeholder="Escribe tu mensaje..."></textarea>
+          <span class="form__error" aria-hidden="true"></span>
+        </label>
+
+        <div class="form__actions">
+          <button class="button button--primary" type="submit">Enviar mensaje</button>
+          <div class="form__status" aria-live="polite"></div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <strong>ProdSoft</strong>
+        <p>Soluciones para empresas modernas. soporte@prodsoft.com</p>
+      </div>
+      <div class="footer__col">
+        <nav class="footer__nav">
+          <a href="#features">Características</a>
+          <a href="#pricing">Precios</a>
+          <a href="#contact">Contacto</a>
+        </nav>
+      </div>
+      <div class="footer__col">
+        <div class="footer__social">
+          <a href="#" aria-label="Twitter">Twitter</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        </div>
+        <small>© 2025 ProdSoft</small>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
